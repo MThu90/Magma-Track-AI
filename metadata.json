@@ -1,0 +1,5 @@
+{
+  "name": "MagmaTrack AI",
+  "description": "Real-time seismic monitoring and volcanic activity analysis dashboard using Gemini 2.5 to interpret magma movement patterns.",
+  "requestFramePermissions": []
+}
